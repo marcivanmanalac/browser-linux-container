@@ -1,4 +1,4 @@
-FROM ubuntu:24.04
+FROM ubuntu:22.04
 
 ENV DEBIAN_FRONTEND=noninteractive
 
@@ -9,7 +9,8 @@ RUN apt-get update && apt-get install -y \
     tigervnc-standalone-server \
     tigervnc-common \
     novnc \
-    websockify \
+    python3-websockify \
+    python3-numpy \
     net-tools \
     supervisor \
     dbus-x11 \
