@@ -17,6 +17,7 @@ RUN apt-get update && apt-get install -y \
     xfonts-base \
     xfonts-100dpi \
     xfonts-75dpi \
+    iputils-ping \
     && apt-get clean \
     && rm -rf /var/lib/apt/lists/*
 
