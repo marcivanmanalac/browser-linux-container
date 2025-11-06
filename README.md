@@ -18,3 +18,7 @@ docker run -d --name ubuntu-gui22 -p 6080:6080 -p 5901:5901 -v ubuntu-home:/root
 ```
 
 After the container is running you can visit http://localhost:6080/vnc.html to access the GUI.
+
+Verify installs of:
+Gazebo with ```gz --version```
+MissionPlanner/Ardupilot with ```mono <PATH_TO>/MissionPlanner/MissionPlanner/exe```
